@@ -1,0 +1,185 @@
+        body {
+            color: #E1DCC9;
+            font-family: "Special Gothic Condensed One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            background-color: black;
+        }
+
+        h1 {
+            color: rgb(0, 255, 0);
+            font-family: "Special Gothic Condensed One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 150pt;
+            padding: 70px;
+            margin: 0px;
+        }
+
+        h2 {
+            color: #E1DCC9;
+            font-family: "Special Gothic Condensed One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .hero {
+            height: 800px;
+            width: 100%;
+            background-color: rgb(0, 0, 0);
+            overflow: hidden; 
+            position: relative;
+        }
+
+        .center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+        }
+
+        .herotext {
+            color: rgba(0, 255, 0, 0.501);
+            display: flex;
+        }
+
+        .right-text {
+            text-align: right;
+        }
+
+        .sidetext {
+            max-height: 800px;
+            margin: 0px;
+            padding: 0px;
+            color: rgba(0, 255, 0, 0.767);
+        }
+
+        .sub-head {
+            font-size: 50pt;
+            text-align: center;
+            margin-top: 120px;
+            margin-top: 300px;
+        }
+
+        .hobbies {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            gap: 50px;
+            margin: 0px auto;
+            padding: 0px;
+        }
+
+        .logo-img {
+            height: 50px;
+            margin-top: 30px;
+            padding: 0px;
+        }
+
+
+        .edu {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            gap: 50px;
+            margin: 0px auto;
+            padding: 0px;
+        }
+
+        .gymjs-logo{
+            border-radius: 15px;
+        }
+
+
+        h3{ 
+            font-size: 20pt;
+        }
+
+        p{
+            color: #e1dcc9c7;
+        }
+
+        .edu-h2{
+            margin-top: 300px;
+        }
+
+        .contact-ul{
+            list-style: none;
+        }
+
+        .whatsapp-logo{
+            margin: 0px 30px;
+        }
+
+        .contact-itm{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .a-text{
+            margin-top: 20px;
+            margin-bottom: 40px;
+            color: #E1DCC9;
+            font-size: 15pt;
+            text-decoration: none;
+        }
+
+        .whatsapp-logo{
+            height: 65px;
+            margin-top: 30px;
+        }
+
+        .github-logo{
+            height: 75px;
+        }
+        
+        .contact-itm{
+            background-color: rgba(250, 235, 215, 0.164);
+            margin: 30px;
+            border: #e1dcc92c solid 5px;
+            border-radius: 30px;
+        }
+
+        .up-img:hover{
+            height: 60px;
+            transition: 100ms;
+        }
+
+
+        @media(max-width:700px){
+            h1{
+                font-size: 70pt;
+            }
+
+            .sidetext{
+                font-size: 5pt;
+            }
+
+            .hobbies{
+                display: flex;
+                flex-direction: column;
+            }
+
+            .edu{
+                display: flex;
+                flex-direction: column;
+            }
+
+            .sub-head{
+                font-size: 40pt;
+            }
+
+            h3{
+                font-size: 17pt;
+            }
+
+            p{
+                font-size: small;
+            }
+        }
